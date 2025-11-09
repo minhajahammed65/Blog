@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="text-2xl font-bold">DjangoBlog</a>
+
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-blue-200">Home</a>
+                    <a href="blog_list.html" class="hover:text-blue-200">Blogs</a>
+
+                    <!-- These will be dynamic in Django based on authentication -->
+                    <a href="write_blog.html" class="hover:text-blue-200">Write Blog</a>
+                    <a href="profile.html" class="hover:text-blue-200">Profile</a>
+                    <a href="login.html" class="bg-blue-700 hover:bg-blue-800 px-3 py-1 rounded">Logout</a>
+
+                    <!-- Uncomment for non-authenticated state -->
+                    <!--
+                    <a href="login.html" class="hover:text-blue-200">Login</a>
+                    <a href="register.html" class="bg-blue-700 hover:bg-blue-800 px-3 py-1 rounded">Register</a>
+                    -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 DjangoBlog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

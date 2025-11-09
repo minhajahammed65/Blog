@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write Blog - Django Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="text-2xl font-bold">DjangoBlog</a>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-blue-200">Home</a>
+                    <a href="blog_list.html" class="hover:text-blue-200">Blogs</a>
+                    <a href="write_blog.html" class="hover:text-blue-200">Write Blog</a>
+                    <a href="profile.html" class="hover:text-blue-200">Profile</a>
+                    <a href="login.html" class="bg-blue-700 hover:bg-blue-800 px-3 py-1 rounded">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl font-bold text-gray-800 mb-6">Write a New Blog Post</h1>
+            
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <form class="p-6">
+                    <!-- Title -->
+                    <div class="mb-6">
+                        <label for="title" class="block text-gray-700 font-medium mb-2">Title</label>
+                        <input type="text" id="title" name="title" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter blog title" required>
+                    </div>
+                    
+                    <!-- Category -->
+                    <div class="mb-6">
+                        <label for="category" class="block text-gray-700 font-medium mb-2">Category</label>
+                        <select id="category" name="category" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">Select a category</option>
+                            <option value="django">Django</option>
+                            <option value="python">Python</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="authentication">Authentication</option>
+                            <option value="api">API</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="mb-6">
+                        <label for="content" class="block text-gray-700 font-medium mb-2">Content</label>
+                        <textarea id="content" name="content" rows="15" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Write your blog content here..." required></textarea>
+                    </div>
+                    
+                    <!-- Actions -->
+                    <div class="flex justify-end space-x-4">
+                        <button type="button" class="border border-gray-300 text-gray-700 hover:bg-gray-50 px-4 py-2 rounded-lg">Save Draft</button>
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg">Publish</button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Tips -->
+            <div class="bg-blue-50 p-4 rounded-lg mt-6">
+                <h3 class="font-medium text-blue-800 mb-2">Writing Tips</h3>
+                <ul class="text-blue-700 list-disc pl-5">
+                    <li>Make your title catchy and descriptive</li>
+                    <li>Use headings to break up your content</li>
+                    <li>Include code examples when relevant</li>
+                    <li>Proofread before publishing</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 DjangoBlog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

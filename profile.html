@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Django Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="text-2xl font-bold">DjangoBlog</a>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="hover:text-blue-200">Home</a>
+                    <a href="blog_list.html" class="hover:text-blue-200">Blogs</a>
+                    <a href="write_blog.html" class="hover:text-blue-200">Write Blog</a>
+                    <a href="profile.html" class="hover:text-blue-200">Profile</a>
+                    <a href="login.html" class="bg-blue-700 hover:bg-blue-800 px-3 py-1 rounded">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl font-bold text-gray-800 mb-6">User Profile</h1>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Profile Info -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <!-- Profile Picture -->
+                            <div class="flex justify-center mb-4">
+                                <div class="w-24 h-24 bg-blue-100 rounded-full flex items-center justify-center">
+                                    <span class="text-3xl font-bold text-blue-600">J</span>
+                                </div>
+                            </div>
+                            
+                            <!-- User Info -->
+                            <div class="text-center">
+                                <h2 class="text-xl font-bold text-gray-800">johndoe</h2>
+                                <p class="text-gray-600">john.doe@example.com</p>
+                                <p class="text-gray-500 text-sm mt-2">Member since: January 2023</p>
+                            </div>
+                            
+                            <!-- Stats -->
+                            <div class="mt-6 grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-blue-50 p-3 rounded-lg">
+                                    <p class="text-2xl font-bold text-blue-600">12</p>
+                                    <p class="text-sm text-gray-600">Blogs</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded-lg">
+                                    <p class="text-2xl font-bold text-green-600">47</p>
+                                    <p class="text-sm text-gray-600">Comments</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Actions -->
+                            <div class="mt-6 space-y-3">
+                                <a href="write_blog.html" class="w-full bg-blue-600 hover:bg-blue-700 text-white text-center block py-2 rounded-lg">Write New Blog</a>
+                                <a href="#" class="w-full border border-gray-300 text-gray-700 hover:bg-gray-50 text-center block py-2 rounded-lg">Edit Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- User's Blogs -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">My Blogs</h2>
+                            
+                            <div class="space-y-4">
+                                <!-- Blog 1 -->
+                                <div class="border-b border-gray-200 pb-4">
+                                    <h3 class="text-lg font-semibold text-gray-800 mb-1"><a href="blog_detail.html" class="hover:text-blue-600">Getting Started with Django</a></h3>
+                                    <p class="text-gray-600 text-sm mb-2">Published: January 15, 2023</p>
+                                    <p class="text-gray-700">Learn how to build web applications with Django, a high-level Python web framework that encourages rapid development and clean, pragmatic design.</p>
+                                    <div class="mt-2 flex space-x-2">
+                                        <a href="write_blog.html" class="text-blue-600 hover:text-blue-800 text-sm">Edit</a>
+                                        <a href="#" class="text-red-600 hover:text-red-800 text-sm">Delete</a>
+                                        <span class="text-gray-500 text-sm">24 Likes • 8 Comments</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Blog 2 -->
+                                <div class="border-b border-gray-200 pb-4">
+                                    <h3 class="text-lg font-semibold text-gray-800 mb-1"><a href="blog_detail.html" class="hover:text-blue-600">Django Models Explained</a></h3>
+                                    <p class="text-gray-600 text-sm mb-2">Published: February 5, 2023</p>
+                                    <p class="text-gray-700">A deep dive into Django models and how to define relationships between them.</p>
+                                    <div class="mt-2 flex space-x-2">
+                                        <a href="write_blog.html" class="text-blue-600 hover:text-blue-800 text-sm">Edit</a>
+                                        <a href="#" class="text-red-600 hover:text-red-800 text-sm">Delete</a>
+                                        <span class="text-gray-500 text-sm">18 Likes • 5 Comments</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-4 text-center">
+                                <a href="blog_list.html" class="text-blue-600 hover:text-blue-800 font-medium">View All My Blogs →</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Recent Activity -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden mt-6">
+                        <div class="p-6">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">Recent Activity</h2>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                        <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-800">You commented on <a href="blog_detail.html" class="text-blue-600 hover:text-blue-800">"Django REST Framework Tutorial"</a></p>
+                                        <p class="text-gray-500 text-sm">2 hours ago</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 p-2 rounded-full mr-3">
+                                        <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-800">You liked <a href="blog_detail.html" class="text-blue-600 hover:text-blue-800">"Python Decorators Explained"</a></p>
+                                        <p class="text-gray-500 text-sm">1 day ago</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-purple-100 p-2 rounded-full mr-3">
+                                        <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-800">You published <a href="blog_detail.html" class="text-blue-600 hover:text-blue-800">"Django Models Explained"</a></p>
+                                        <p class="text-gray-500 text-sm">3 days ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 DjangoBlog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
